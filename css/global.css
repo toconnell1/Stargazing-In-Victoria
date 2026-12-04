@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Garamond', 'Georgia', 'Helvetica', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #2d2d2d;
+    background-color: #dfe3de;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    scroll-behavior: smooth;
+}
+
+header {
+    background-color: #1f3541;
+    color: white;
+    padding: 16px 24px;
+    font-size: 18px;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer {
+    background-color: #1f3541;
+    color: white;
+    padding: 16px 32px;
+    text-align: center;
+    font-size: 16px;
+    position: relative;
+    width: 100%;
+    margin-top: auto;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: bold;
+    flex: 1;
+}
+
+#hamburger_menu {
+    display: block;
+    cursor: pointer;
+    z-index: 1001;
+    margin-left: 16px;
+}
+
+#hamburger_checkbox {
+    display: none;
+}
+
+#hamburger_icon {
+    display: block;
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+.srt-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+
+}
+
+nav {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    background-color: #1f3541;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 200px;
+    z-index: 999;
+    border-radius: 0;
+}
+
+#hamburger_checkbox:checked ~ nav {
+    display: flex;
+}
+
+nav a {
+    font-size: 19px;
+    color: white;
+    text-decoration: none;
+    padding: 16px;
+    border-radius: 0;
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background: #4f6d94;
+    transform: none;
+
+}
+
+nav a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: -2px;
+}
+
+nav a.active_nav {
+    background: #2e4c6d;
+    color: white;
+}
+
+p > a {
+    color: white;
+    text-decoration: none;
+}
+
+p > a:hover {
+    color: #4f6d94;
+}
+
+@media only screen and (min-width: 768px) {
+    #hamburger_menu {
+        display: none;
+    }
+
+    #hamburger_icon {
+        display: none;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+        flex: none;
+        background-color: transparent;
+        position: static;
+        width: auto;
+    }
+
+    nav a {
+        font-size: 18px;
+        padding: 12px 24px;
+    }
+}

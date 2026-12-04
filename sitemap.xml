@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>https://localhost/index.html</loc>
+        <lastmod>2026-11-27T21:00:00+11:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1</priority>
+    </url>
+    <url>
+        <loc>https://localhost/gallery.html</loc>
+        <lastmod>2026-11-27T21:00:00+11:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1</priority>
+    </url>
+    <url>
+        <loc>https://localhost/about.html</loc>
+        <lastmod>2026-11-27T21:00:00+11:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1</priority>
+    </url>
+    <url>
+        <loc>https://localhost/contact.html</loc>
+        <lastmod>2026-11-27T21:00:00+11:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1</priority>
+    </url>
+</urlset>

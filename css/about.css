@@ -1,0 +1,50 @@
+h2, h3 {
+  font-size: 24px;
+  font-weight: bolder;
+  text-align: center;
+  color: #2e4c6d;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+p,
+li {
+  font-size: 18px;
+}
+
+main {
+  display: grid;
+  gap: 20px;
+  padding: 20px;
+}
+
+main > * {
+  background-color: #fafafa;
+}
+
+main > section {
+  font-size: 30px;
+  padding: 20px;
+  text-align: justify;
+}
+
+section > * {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+section > *:last-child {
+    margin-bottom: 0;
+}
+
+li {
+    list-style: none;
+}
+
+@media only screen and (min-width: 768px) {
+  main {
+    grid-template-columns: auto auto;
+  }
+}
